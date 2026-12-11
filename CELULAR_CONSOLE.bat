@@ -140,7 +140,7 @@ call :GET_DEVICE_STATE
 if errorlevel 1 goto :AUTO_RECOVERY
 
 echo   [5/5] Transmissao de tela .... Iniciando
-scrcpy.exe -s "!TARGET!" --video-codec=h264 --video-bit-rate=%BITRATE% --max-size=%MAXSIZE% --max-fps=%FPS% --video-buffer=%VIDEO_BUFFER% --no-audio --fullscreen
+scrcpy.exe -s "!TARGET!" --keyboard=uhid --mouse=uhid --video-codec=h264 --video-bit-rate=%BITRATE% --max-size=%MAXSIZE% --max-fps=%FPS% --video-buffer=%VIDEO_BUFFER% --no-audio --fullscreen
 set "SCRCPY_EXIT=!ERRORLEVEL!"
 if "!SCRCPY_EXIT!"=="0" goto :END
 
