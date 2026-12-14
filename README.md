@@ -4,7 +4,7 @@ Transforme o celular em console, usando o Windows apenas como monitor. Para func
 
 ## No celular (o console)
 Instale:
-- [GameNative](https://github.com/utkarshdalal/GameNative/releases)
+- [GameNative](https://github.com/utkarshdalal/GameNative/releases) ou [GameHub](https://gamehub.xiaoji.com/en/)
 - [Better Couch](https://github.com/OFraNath/better-couch-launcher/releases)
 - [Luna Browser](https://github.com/newhalo/luna-browser/releases)
 - [Inlay](https://github.com/dakingeman/inlay/releases)
